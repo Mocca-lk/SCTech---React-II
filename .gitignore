@@ -1,0 +1,7 @@
+node_modules/
+testes/
+*.txt  
+# Arquivos txt não vão subir para o github
+
+senhas.txt
+# Senhas serão ignoradas - não subirão ao github
